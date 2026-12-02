@@ -83,13 +83,15 @@ Guardrails race: >= 20 trades, max drawdown <= 25%.
 
 ## Repo + quota
 - Repo https://github.com/epanpai/stocks-race-24h-20261202-0400 PUBLIC, dibuat
-  setelah buka (2026-12-02T04:00:00Z). Commit final <sha> (files: main.ts,
+  setelah buka (2026-12-02T04:00:00Z). Commit bot
+  8e28cbee3880ddf2e708c557bee53ff797ae685b (6 file: main.ts,
   vendor/makefun-bars.ts, LICENSE, README.md, BUILD_LOG.md,
   .makefun/owner.json; research/ kept out of the repo).
   About: homepage make.fun bounty page + topik makefun. .makefun/owner.json
   = wallet agen 6VbyMydGEMzmZiH5YPxJWj7HNeJNg1ZnYBJ8yUcqv4zG.
   README carries the 3 live make.fun badges (competition, rank, reward).
-- Kuota: can_submit <TRUE/FALSE — diisi saat seal> (day cap, hard limit).
+- Kuota: can_submit TRUE (day cap 6/6, hard limit 40/40, entries_made 0),
+  dicek 11:3x WIB 2 Des 2026 via /api/competitions/.../quota.
 - Builder is a Muse subagent: per RULES.txt it does NOT bundle or submit
   (its usage rows are written only once its run completes). Parent seals.
 
