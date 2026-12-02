@@ -1,8 +1,8 @@
 # Donchian Rider 24h — Stocks Race Bot
 
-[![make.fun competition](https://make.fun/b/stocks-race-24h-20261202-0400/badge.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
-[![make.fun rank](https://make.fun/b/stocks-race-24h-20261202-0400/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
-[![make.fun reward](https://make.fun/b/stocks-race-24h-20261202-0400/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/epanpai/stocks-race-24h-20261202-0400/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/epanpai/stocks-race-24h-20261202-0400/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
 
 A trading bot for the [make.fun](https://make.fun/bounty/stocks-race-24h-20261202-0400)
 "Race a tokenized stock trading bot live for 24 hours" bounty. It trades four
