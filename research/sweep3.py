@@ -1,0 +1,18 @@
+import sys; sys.path.insert(0,'/home/hatch/workspace/makefun/stocks-race-24h-20261202-0400/research')
+from sim4 import sim
+base=dict(fast=12,slow=26,donch_n=20,mom_bars=10,mom_bps=25,veto_bars=60,veto_bps=-50,trail_bps=100,target=500)
+def show(name, p):
+    r=sim(p); h1=sim(p,0,720); h2=sim(p,720,1440)
+    print(f"{name:34s} full {r['pnl']:+7.2f} tr{r['trades']:3d} dd{r['maxdd']:5.2f} | h1 {h1['pnl']:+7.2f} h2 {h2['pnl']:+7.2f}")
+show('base', base)
+show('ema_exit', dict(base, ema_exit=True))
+show('ema_exit trail60', dict(base, ema_exit=True, trail_bps=60))
+show('ema_exit trail200', dict(base, ema_exit=True, trail_bps=200))
+show('break 10bps', dict(base, break_bps=10))
+show('break 20bps', dict(base, break_bps=20))
+show('donch 60', dict(base, donch_n=60))
+show('donch 60 ema_exit', dict(base, donch_n=60, ema_exit=True))
+show('mom_bars 30', dict(base, mom_bars=30, mom_bps=40))
+show('mom_bars 30 ema_exit', dict(base, mom_bars=30, mom_bps=40, ema_exit=True))
+show('donch60 mom30 ema_exit', dict(base, donch_n=60, mom_bars=30, mom_bps=40, ema_exit=True))
+show('trail 200 ema_exit mom15', dict(base, trail_bps=200, ema_exit=True, mom_bps=15))

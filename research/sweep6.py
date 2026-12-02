@@ -1,0 +1,16 @@
+import sys; sys.path.insert(0,'/home/hatch/workspace/makefun/stocks-race-24h-20261202-0400/research')
+from sim4 import sim
+d60=dict(fast=12,slow=26,donch_n=60,mom_bars=10,mom_bps=25,veto_bars=60,veto_bps=-50,trail_bps=100,target=500,break_bps=10)
+def show(name, p):
+    r=sim(p); h1=sim(p,0,720); h2=sim(p,720,1440)
+    print(f"{name:40s} full {r['pnl']:+7.2f} tr{r['trades']:3d} dd{r['maxdd']:5.2f} | h1 {h1['pnl']:+7.2f} h2 {h2['pnl']:+7.2f}")
+show('donch60 break10', d60)
+show('ratchet 80->40', dict(d60, ratchet=(80,40)))
+show('ratchet 100->50', dict(d60, ratchet=(100,50)))
+show('ratchet 60->30', dict(d60, ratchet=(60,30)))
+show('rev exit ret10<-30', dict(d60, rev_bps=30))
+show('rev exit ret10<-50', dict(d60, rev_bps=50))
+show('take 200', dict(d60, take_bps=200))
+show('ratchet 80->40 + rev30', dict(d60, ratchet=(80,40), rev_bps=30))
+show('ratchet 80->40 + take 250', dict(d60, ratchet=(80,40), take_bps=250))
+show('trail 80 ratchet 80->40', dict(d60, trail_bps=80, ratchet=(80,40)))
